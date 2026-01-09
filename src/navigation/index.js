@@ -23,7 +23,7 @@ function AppNavigation() {
         <Stack.Screen name="RecipeDetail" component={RecipeDetailScreen} />
         <Stack.Screen name="MyFood" component={MyRecipeScreen} />
         <Stack.Screen name="CustomRecipesScreen" component={CustomRecipesScreen} />
-        <Stack.Screen name="RecipesFormScreen" component={RecipesFormScreen} />
+        <Stack.Screen name="RecipesForm" component={RecipesFormScreen} />
         <Stack.Screen name="FavoriteScreen" component={FavoriteScreen} />
       </Stack.Navigator>
     </NavigationContainer>
